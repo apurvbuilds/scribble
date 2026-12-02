@@ -5,12 +5,13 @@
   "description": "Open-source multiplayer drawing and guessing game.",
   "license": "MIT",
   "scripts": {
-    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "start": "npm run start --prefix server",
-    "build": "npm run build --prefix client",
-    "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+    "dev": "concurrently -n server,client -c cyan,magenta \"pnpm --dir server run dev\" \"pnpm --dir client run dev\"",
+    "start": "pnpm --dir server run start",
+    "build": "pnpm --dir client run build",
+    "install:all": "pnpm install --frozen-lockfile && pnpm --dir server install --frozen-lockfile && pnpm --dir client install --frozen-lockfile"
   },
   "devDependencies": {
     "concurrently": "^9.2.1"
-  }
+  },
+  "packageManager": "pnpm@12.18.0"
 }

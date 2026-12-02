@@ -15,11 +15,11 @@ MIT. See [LICENSE](LICENSE).
 Requires Node.js 20 or newer.
 
 ```bash
-npm run install:all
-npm run dev
+pnpm run install:all
+pnpm run dev
 ```
 
-`npm run dev` starts both processes with `concurrently`:
+`pnpm run dev` starts both processes with `concurrently`:
 
 - Game server at [http://localhost:3001](http://localhost:3001)
 - React client at [http://localhost:5173](http://localhost:5173)
